@@ -1,0 +1,51 @@
+Ruta	Almacén de Salida	Tienda de Destino	RUC Conductor	Placa del Conductor	Celular del Conductor	Tipo de Producto	Stock de OSLO Logistics	Cantidad Transportada
+Ruta 2	OSLO Logistics	Makro	8479902459	DEF-4657	+51 918728463	Electrodomésticos	189	2
+Ruta 10	OSLO Logistics	Plaza Vea	1136505587	ABC-4582	+51 931227216	Tecnología	56	9
+Ruta 4	OSLO Logistics	Plaza Vea	6241752544	GHI-1106	+51 921429110	Muebles	137	5
+Ruta 3	OSLO Logistics	Makro	2445662585	ABC-7224	+51 912981052	Ropa	138	10
+Ruta 5	OSLO Logistics	Makro	8429141456	ABC-7201	+51 910576383	Tecnología	125	10
+Ruta 6	OSLO Logistics	Makro	4026113008	ABC-4733	+51 938840994	Electrodomésticos	109	2
+Ruta 7	OSLO Logistics	Plaza Vea	8877444318	DEF-7065	+51 947683626	Alimentos	118	2
+Ruta 10	OSLO Logistics	Makro	2051454923	JKL-7216	+51 936231783	Tecnología	106	6
+Ruta 1	OSLO Logistics	Makro	4529615275	GHI-7572	+51 935935572	Electrodomésticos	104	10
+Ruta 6	OSLO Logistics	Makro	8110054933	JKL-8517	+51 919175900	Ropa	85	4
+Ruta 9	OSLO Logistics	Plaza Vea	7801222128	GHI-4593	+51 918566572	Tecnología	176	2
+Ruta 1	OSLO Logistics	Makro	8217611860	ABC-7304	+51 951220073	Tecnología	169	9
+Ruta 5	OSLO Logistics	Makro	8519962896	GHI-2827	+51 939392920	Muebles	90	8
+Ruta 1	OSLO Logistics	Plaza Vea	4272602734	ABC-5889	+51 985758349	Tecnología	100	3
+Ruta 6	OSLO Logistics	Makro	9592390865	GHI-9005	+51 902614124	Electrodomésticos	142	5
+Ruta 4	OSLO Logistics	Makro	1338258951	JKL-2133	+51 971498611	Alimentos	82	8
+Ruta 9	OSLO Logistics	Makro	6633778586	GHI-8177	+51 969467853	Muebles	80	4
+Ruta 4	OSLO Logistics	Makro	2452066459	DEF-4608	+51 900965138	Electrodomésticos	65	4
+Ruta 2	OSLO Logistics	Makro	8987073217	ABC-9423	+51 931944441	Ropa	174	4
+Ruta 9	OSLO Logistics	Makro	7769777475	DEF-8749	+51 954634663	Alimentos	74	2
+Ruta 7	OSLO Logistics	Plaza Vea	7114223633	JKL-1887	+51 990377459	Electrodomésticos	65	7
+Ruta 6	OSLO Logistics	Makro	2067970820	DEF-9786	+51 960211891	Alimentos	158	3
+Ruta 5	OSLO Logistics	Plaza Vea	4965395580	JKL-2604	+51 906789850	Tecnología	53	2
+Ruta 4	OSLO Logistics	Makro	7040502394	JKL-4502	+51 953826716	Electrodomésticos	92	7
+Ruta 1	OSLO Logistics	Plaza Vea	7249213370	JKL-8973	+51 920776478	Alimentos	125	4
+Ruta 1	OSLO Logistics	Makro	8507497883	ABC-1821	+51 978406989	Muebles	178	9
+Ruta 3	OSLO Logistics	Makro	1798112150	ABC-4853	+51 954193837	Electrodomésticos	195	4
+Ruta 10	OSLO Logistics	Makro	3660223333	JKL-9565	+51 942462441	Ropa	102	6
+Ruta 4	OSLO Logistics	Plaza Vea	2699887270	GHI-8491	+51 942436584	Electrodomésticos	52	8
+Ruta 10	OSLO Logistics	Makro	9904586976	DEF-9288	+51 935594597	Alimentos	139	2
+Ruta 4	OSLO Logistics	Plaza Vea	2224011538	JKL-9900	+51 994427530	Ropa	185	1
+Ruta 9	OSLO Logistics	Plaza Vea	4771526597	GHI-2891	+51 914366125	Tecnología	89	5
+Ruta 5	OSLO Logistics	Makro	8377088167	DEF-5325	+51 967834855	Muebles	114	1
+Ruta 2	OSLO Logistics	Plaza Vea	8856990236	ABC-1058	+51 944769200	Alimentos	117	3
+Ruta 8	OSLO Logistics	Plaza Vea	3409076656	ABC-2232	+51 992747083	Alimentos	189	1
+Ruta 6	OSLO Logistics	Makro	2845919895	ABC-6050	+51 948942697	Electrodomésticos	141	4
+Ruta 4	OSLO Logistics	Makro	9051829827	DEF-4878	+51 921810617	Alimentos	155	1
+Ruta 3	OSLO Logistics	Plaza Vea	6360837474	DEF-2771	+51 951343880	Electrodomésticos	170	4
+Ruta 4	OSLO Logistics	Plaza Vea	6796738787	DEF-4652	+51 903176186	Alimentos	152	6
+Ruta 5	OSLO Logistics	Makro	6493800024	JKL-9785	+51 944446182	Electrodomésticos	79	5
+Ruta 3	OSLO Logistics	Plaza Vea	1164313410	JKL-6663	+51 997783662	Ropa	161	10
+Ruta 9	OSLO Logistics	Makro	3476426797	GHI-1727	+51 995131550	Muebles	50	9
+Ruta 9	OSLO Logistics	Makro	6859286614	ABC-6409	+51 983638503	Ropa	81	5
+Ruta 9	OSLO Logistics	Plaza Vea	8159250505	GHI-7592	+51 993577729	Ropa	191	3
+Ruta 4	OSLO Logistics	Plaza Vea	7739255769	JKL-9977	+51 900054484	Ropa	123	4
+Ruta 7	OSLO Logistics	Plaza Vea	7292076361	JKL-4501	+51 968608612	Muebles	93	2
+Ruta 5	OSLO Logistics	Plaza Vea	2333241445	DEF-3414	+51 903278320	Electrodomésticos	112	8
+Ruta 10	OSLO Logistics	Makro	7250964836	DEF-7291	+51 966354180	Muebles	112	3
+Ruta 1	OSLO Logistics	Makro	8638257497	DEF-3881	+51 993403697	Tecnología	168	1
+Ruta 9	OSLO Logistics	Makro	5816198518	DEF-8612	+51 989600766	Tecnología	193	10
